@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f8f9fa"/>
+  
+  <!-- Title -->
+  <text x="400" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2c3e50">
+    Sensor Types in Humanoid Robotics
+  </text>
+  
+  <!-- Vision Category (Left) -->
+  <rect x="50" y="70" width="220" height="480" rx="10" fill="#e3f2fd" stroke="#1976d2" stroke-width="2"/>
+  <text x="160" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1976d2">Vision Sensors</text>
+  
+  <!-- Vision Items -->
+  <g transform="translate(70, 130)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#1976d2" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">RGB Camera</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">Color images, object recognition</text>
+  </g>
+  
+  <g transform="translate(70, 220)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#1976d2" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Depth Camera</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">Per-pixel distance (RGB-D)</text>
+  </g>
+  
+  <g transform="translate(70, 310)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#1976d2" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Stereo Camera</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">Depth via triangulation</text>
+  </g>
+  
+  <g transform="translate(70, 400)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#1976d2" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Event Camera</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">μs latency, brightness changes</text>
+  </g>
+  
+  <!-- Touch Category (Center) -->
+  <rect x="290" y="70" width="220" height="480" rx="10" fill="#fff3e0" stroke="#f57c00" stroke-width="2"/>
+  <text x="400" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f57c00">Touch Sensors</text>
+  
+  <!-- Touch Items -->
+  <g transform="translate(310, 130)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#f57c00" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Force-Torque</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">6-axis F/T at joints</text>
+  </g>
+  
+  <g transform="translate(310, 220)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#f57c00" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Tactile Array</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">High-res pressure maps</text>
+  </g>
+  
+  <g transform="translate(310, 310)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#f57c00" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Contact Switch</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">Binary collision detection</text>
+  </g>
+  
+  <g transform="translate(310, 400)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#f57c00" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Capacitive</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">Proximity and light touch</text>
+  </g>
+  
+  <!-- Proprioception Category (Right) -->
+  <rect x="530" y="70" width="220" height="480" rx="10" fill="#f3e5f5" stroke="#7b1fa2" stroke-width="2"/>
+  <text x="640" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#7b1fa2">Proprioception</text>
+  
+  <!-- Proprioception Items -->
+  <g transform="translate(550, 130)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#7b1fa2" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Encoders</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">Joint angle measurement</text>
+  </g>
+  
+  <g transform="translate(550, 220)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#7b1fa2" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">IMU</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">Acceleration + angular velocity</text>
+  </g>
+  
+  <g transform="translate(550, 310)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#7b1fa2" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Current Sensors</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">Motor torque inference</text>
+  </g>
+  
+  <g transform="translate(550, 400)">
+    <rect x="0" y="0" width="180" height="70" rx="5" fill="#ffffff" stroke="#7b1fa2" stroke-width="1.5"/>
+    <text x="90" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Temperature</text>
+    <text x="90" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666">Motor/electronics health</text>
+  </g>
+  
+  <!-- Bottom labels -->
+  <text x="160" y="575" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1976d2" font-weight="bold">External Perception</text>
+  <text x="400" y="575" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#f57c00" font-weight="bold">Physical Interaction</text>
+  <text x="640" y="575" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#7b1fa2" font-weight="bold">Internal State</text>
+</svg>
